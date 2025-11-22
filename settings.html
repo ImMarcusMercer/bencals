@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>BENCALS Inventory – Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <img src="assets/images/logo.jpeg" alt="BENCALS Logo" class="brand-logo" />
+            <span class="brand-name">BENCALS Inventory</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link"><span>Dashboard</span></a>
+            <a href="products.html" class="nav-link"><span>Products</span></a>
+            <a href="categories.html" class="nav-link"><span>Categories</span></a>
+            <a href="suppliers.html" class="nav-link"><span>Suppliers</span></a>
+            <a href="transactions.html" class="nav-link"><span>Transactions</span></a>
+            <a href="reports.html" class="nav-link"><span>Reports</span></a>
+            <a href="users.html" class="nav-link"><span>Users</span></a>
+            <a href="settings.html" class="nav-link"><span>Settings</span></a>
+        </nav>
+    </aside>
+
+    <div class="content-wrapper">
+        <header class="topbar">
+            <div class="topbar-left">
+                <h1 class="page-title">Products</h1>
+            </div>
+            <div class="topbar-right">
+                <div class="user-info">
+                    <span class="user-name">Admin User</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="section-header">
+                <h2>Settings</h2>
+            </section>
+
+            <section class="settings-grid">
+                <div class="card">
+                    <h3>Inventory Settings</h3>
+                    <label>
+                        <span>Reorder threshold default:</span>
+                        <input type="number" class="input" value="10" />
+                    </label>
+                    <label>
+                        <span>Allow negative stock:</span>
+                        <select class="input">
+                            <option>No</option>
+                            <option>Yes</option>
+                        </select>
+                    </label>
+                    <button class="btn primary">Save</button>
+                </div>
+
+                <div class="card">
+                    <h3>Organization Info</h3>
+                    <label>
+                        <span>Business Name:</span>
+                        <input type="text" class="input" value="BENCALS" />
+                    </label>
+                    <label>
+                        <span>Address:</span>
+                        <input type="text" class="input" />
+                    </label>
+                    <button class="btn primary">Save</button>
+                </div>
+            </section>
+        </main>
+
+    </div>
+</div>
+
+<script src="assets/js/nav.js"></script>
+</body>
+</html>
